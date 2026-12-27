@@ -1,0 +1,24 @@
+Cargo.toml
+  h_9df9c32c3f321d 72
+git-branchless-lib/src/git/repo.rs
+  h_9df9c32c3f321d 1115
+Cargo.lock
+  h_9df9c32c3f321d 1819,1821,2276,2278
+git-branchless-lib/src/git/reference.rs
+  h_9df9c32c3f321d 260,340
+git-branchless-lib/src/git/tree.rs
+  h_9df9c32c3f321d 125,140
+flake.nix
+  h_9df9c32c3f321d 44-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8b4fcb7e945c4f82d717af8658aa9aa4e1d920a2",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
